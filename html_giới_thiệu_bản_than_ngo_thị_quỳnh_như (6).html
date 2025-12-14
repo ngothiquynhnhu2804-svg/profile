@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giới thiệu bản thân</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #c7d2fe, #e0f2fe, #fdf2f8);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      width: 420px;
+      background: #ffffff;
+      border-radius: 22px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+      overflow: hidden;
+      animation: fadeIn 1s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .banner {
+      background: linear-gradient(135deg, #6366f1, #60a5fa);
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .banner h1 {
+      margin: 0;
+      font-size: 28px;
+      letter-spacing: 1px;
+    }
+
+    .banner p {
+      margin-top: 10px;
+      font-size: 15px;
+      opacity: 0.95;
+    }
+
+    .content {
+      padding: 28px;
+    }
+
+    .item {
+      display: flex;
+      align-items: center;
+      margin-bottom: 16px;
+      font-size: 15px;
+      color: #334155;
+    }
+
+    .item span {
+      display: inline-block;
+      min-width: 95px;
+      font-weight: 600;
+      color: #4f46e5;
+    }
+
+    .divider {
+      height: 1px;
+      background: linear-gradient(to right, transparent, #c7d2fe, transparent);
+      margin: 22px 0;
+    }
+
+    .quote {
+      text-align: center;
+      font-style: italic;
+      font-size: 14px;
+      color: #64748b;
+    }
+
+    .footer {
+      background: #f8fafc;
+      text-align: center;
+      padding: 14px;
+      font-size: 13px;
+      color: #475569;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="banner">
+      <h1>Ngô Thị Quỳnh Như</h1>
+      <p>Học sinh Trường Trần Hưng Đạo</p>
+    </div>
+
+    <div class="content">
+      <div class="item"><span>Ngày sinh:</span> 28/04/2008</div>
+      <div class="item"><span>Trường:</span> Trường Trần Hưng Đạo</div>
+      <div class="item"><span>Sở thích:</span> Vẽ, xem phim, đọc sách</div>
+      <div class="item"><span>Tính cách:</span> Trầm tính, ít nói</div>
+
+      <div class="divider"></div>
+
+      <div class="quote">“Lặng lẽ học hỏi, từng ngày hoàn thiện bản thân.”</div>
+    </div>
+
+    <div class="footer">
+      Trang giới thiệu cá nhân | Bài tập Tin học
+    </div>
+  </div>
+
+</body>
+</html>
